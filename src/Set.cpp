@@ -5,9 +5,6 @@ Set::Set(){
 }
 
 
-Set::~Set(){
-}
-
 
 void Set::insert(int val){
     int index = val % hash;

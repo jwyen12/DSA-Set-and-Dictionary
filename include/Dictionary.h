@@ -15,7 +15,6 @@ class Dictionary{
 
     public:
         Dictionary();
-        ~Dictionary();
         void put(int key, std::string value);
         void remove(int key);
         std::string get(int key);

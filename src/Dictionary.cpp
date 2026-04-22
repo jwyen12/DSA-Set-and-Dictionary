@@ -26,12 +26,12 @@ void Dictionary::remove(int key){
         return;
     }
     else{
-        for(auto& i : internalArr[index]){
-            if(i.key == key){
-                internalArr[index].remove(i);
-                return;
-            }
-        }
+        for (auto it = internalArr[index].begin(); it != internalArr[index].end(); it++) {
+		if (it->key == key) {
+			internalArr[index].erase(it);
+			return;
+		}
+	}
         std::cout << "The value was not found" << std::endl;
         return;
     }
@@ -53,10 +53,9 @@ std::string Dictionary::get(int key) {
 
 void Dictionary::display() {
     for (int i = 0; i < hash; i++) {
-        std::cout << "Bucket " << i << ": ";
-        for (auto& i : internalArr[i]) {
-            std::cout << "(" << i.key << ", " << i.value << ") ";
+        for (auto& x : internalArr[i]) {
+            std::cout << "(" << x.key << ", " << x.value << ") ";
         }
+    }
         std::cout << std::endl;
-        }
     }
