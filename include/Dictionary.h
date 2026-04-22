@@ -20,7 +20,4 @@ class Dictionary{
         std::string get(int key);
         void display();
 };
-
-
-
 #endif

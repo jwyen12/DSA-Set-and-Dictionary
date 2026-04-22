@@ -5,7 +5,6 @@ Set::Set(){
 }
 
 
-
 void Set::insert(int val){
     int index = val % hash;
     if(internalArr[index].empty()){

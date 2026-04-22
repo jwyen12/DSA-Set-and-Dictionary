@@ -11,7 +11,6 @@ class Set {
     
     public:
         Set();
-        ~Set();
         void insert(int val);
         void remove(int val);
         bool contains(int val);
